@@ -1,3 +1,5 @@
-Welcome to the LearnASM wiki!
+# For users
+Check out the [examples](https://github.com/KB1RD/LearnASM/wiki/Example-Code).
 
-This wiki is not for the average user, but is for developers looking to help out or just see how LearnASM works. When I have some free time, which may be a while from now, I'll add an explanation of how LearnASM works and how to contribute here.
+# Want to learn how LearnASM works?
+Check out [this](https://github.com/KB1RD/LearnASM/wiki/How-it-works-(CPU-&-Assembler))!
